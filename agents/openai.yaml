@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI视频逆向与分镜导演"
+  short_description: "逆向视频并改写为含具体场景、表演、摄影规格和图片提示词的完整脚本"
+  default_prompt: "使用 $ai-video-script-director 拆解参考视频并按我的要求改写，输出完整制作脚本与图片素材提示词。"
